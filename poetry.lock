@@ -988,14 +988,14 @@ files = [
 
 [[package]]
 name = "parsedatetime"
-version = "2.8"
+version = "2.8.1"
 description = "Parse human-readable date/time text."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "parsedatetime-2.8-py3-none-any.whl", hash = "sha256:bf0c06ba321abbadb580e8fd2bf6ef1fe26c0b6b866ce2daa0df24a48fb1b096"},
-    {file = "parsedatetime-2.8.tar.gz", hash = "sha256:ca4bcf1b9c7b781b9de6fa96fd6fd6f61029bf19ea4bbe1989b9fc90a003b77e"},
+    {file = "parsedatetime-2.8.1-py3-none-any.whl", hash = "sha256:22f802c0c457ec5459db3522384d7c38979484a1147284f660c55c0aa957bceb"},
+    {file = "parsedatetime-2.8.1.tar.gz", hash = "sha256:acf4b79fa7869fe6507b706fc252fd7f2f287f91aa95e77b45bc98e7c1798530"},
 ]
 
 [package.extras]
